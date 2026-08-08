@@ -1,0 +1,7 @@
+# Ignore all documentation and design folders, only track the code
+/Assets/
+/Backend Schema/
+/Documents/
+/Skills/
+/UI-UX Design/
+/User Flow/
